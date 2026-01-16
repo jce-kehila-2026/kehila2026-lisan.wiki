@@ -30,3 +30,6 @@ Unlike general AI tools, our system will not introduce complex or unfamiliar wor
 
 ### Communication
 - All discussions are done using GitHub Issues and Pull Requests
+
+Related issue: [#5 - Create "Team Workflow" page in Wiki](https://github.com/jce-kehila-2026/kehila2026-lisan/issues/5)
+
