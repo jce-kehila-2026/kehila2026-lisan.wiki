@@ -13,15 +13,24 @@ The organization aims to empower women by improving their language skills, which
 ---
 
 ## Project Purpose
-This project was created as part of an academic course to practice:
-- Team collaboration using GitHub
-- Structured task management
-- Documentation through Wiki pages
-- Professional workflow using Issues, Pull Requests, and Reviews
+This project is part of an academic course focused on working with a real organization and managing a full development process from start to finish.
 
-The project does not focus on coding only, but mainly on **organized teamwork and clear documentation**.
+The main goal of the project is to:
+- Work with a real client (the Lisan organization)
+- Study and understand the client’s needs and requirements
+- Analyze the target users and the real problem being addressed
+- Design and develop a software-based solution that fits those needs
+- Experience a first realistic project in software development, similar to industry work
 
----
+Alongside the technical development, the project emphasizes:
+- Professional project management
+- Team collaboration
+- Clear documentation and decision-making
+- Continuous communication within the team and with the organization
+
+This project simulates a real-world software project and serves as a first practical experience in working with an external client.
+GitHub is used as the main platform to manage tasks, document decisions, and coordinate teamwork throughout the project lifecycle.
+
 
 ## What You Can Find in This Wiki
 This Wiki includes:
