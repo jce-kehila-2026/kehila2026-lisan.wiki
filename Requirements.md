@@ -1,4 +1,3 @@
-# **דרישות מערכת(Requirements)**
 
 ##  דרישות פונקציונליות (Functional Requirements)
 
