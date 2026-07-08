@@ -87,11 +87,18 @@ The top section also includes:
 
 The student-view preview allows the administrator to inspect how the platform appears to student users without changing the administrator account permissions.
 
----
+### Dashboard Screenshot
 
-## Dashboard Screenshot
+<details>
+<summary><strong>View Dashboard Screenshot</strong></summary>
 
-<img width="2874" height="1624" alt="لقطة شاشة 2026-07-08 220814" src="https://github.com/user-attachments/assets/b3aeeb6c-1703-47b7-9dfe-6d3bbdb4e155" />
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b3aeeb6c-1703-47b7-9dfe-6d3bbdb4e155" alt="Administrator Dashboard" width="800">
+</p>
+
+</details>
 
 ---
 
@@ -212,11 +219,18 @@ A student can be connected to an appropriate teacher through the student editing
 
 If the teacher does not see the student, confirm that the assignment was saved successfully.
 
----
+### Student Management Screenshot
 
-## Student Management Screenshot
+<details>
+<summary><strong>View Student Management Screenshot</strong></summary>
 
-<img width="2874" height="1624" alt="لقطة شاشة 2026-07-08 221155" src="https://github.com/user-attachments/assets/0655e9fc-6f5d-477d-bb8a-854d5bf448db" />
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0655e9fc-6f5d-477d-bb8a-854d5bf448db" alt="Student Management" width="800">
+</p>
+
+</details>
 
 ---
 
@@ -330,11 +344,18 @@ Before deleting a teacher:
 
 Deleting an administrator account should only be done after confirming that another authorized administrator can maintain the system.
 
----
+### Teacher and Administrator Management Screenshot
 
-## Teacher and Administrator Management Screenshot
+<details>
+<summary><strong>View Teacher and Administrator Management Screenshot</strong></summary>
 
-<img width="2872" height="1624" alt="لقطة شاشة 2026-07-08 221438" src="https://github.com/user-attachments/assets/73b66413-2328-4f6b-a3e1-0b30840c5098" />
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/73b66413-2328-4f6b-a3e1-0b30840c5098" alt="Teacher and Administrator Management" width="800">
+</p>
+
+</details>
 
 ---
 
@@ -411,11 +432,18 @@ Administrators must:
 * Avoid copying personal information into public documents.
 * Follow the organization’s privacy rules.
 
----
+### AI Conversation Review Screenshot
 
-## AI Conversation Review Screenshot
+<details>
+<summary><strong>View AI Conversation Review Screenshot</strong></summary>
 
-<img width="2878" height="1622" alt="لقطة شاشة 2026-07-08 221635" src="https://github.com/user-attachments/assets/4db574a9-1fbb-4d5b-ac4f-0cd3db70a564" />
+<br>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4db574a9-1fbb-4d5b-ac4f-0cd3db70a564" alt="AI Conversation Review" width="800">
+</p>
+
+</details>
 
 ---
 
@@ -512,12 +540,18 @@ Administrators should:
 * Confirm translations with a qualified Hebrew or Arabic speaker when uncertain.
 * Verify that examples do not include personal or inappropriate information.
 
----
+### Vocabulary Review Screenshot
 
-## Vocabulary Review Screenshot
+<details>
+<summary><strong>View Vocabulary Review Screenshot</strong></summary>
 
-<img width="2874" height="1624" alt="لقطة شاشة 2026-07-08 221848" src="https://github.com/user-attachments/assets/6b189567-a143-4573-adae-b6640b656eaa" />
+<br>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6b189567-a143-4573-adae-b6640b656eaa" alt="Vocabulary Review" width="800">
+</p>
+
+</details>
 
 ---
 
@@ -605,10 +639,15 @@ Use this section to confirm:
 * The assigned level is correct.
 * The material title and date are displayed correctly.
 
----
+### Educational Audio Materials Screenshot
 
-## Educational Audio Materials Screenshot
+<details>
+<summary><strong>View Educational Audio Materials Screenshot</strong></summary>
 
-<img width="2876" height="1618" alt="لقطة شاشة 2026-07-08 222113" src="https://github.com/user-attachments/assets/6494ab76-4334-47ba-a755-48e5e4ceb9f6" />
+<br>
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6494ab76-4334-47ba-a755-48e5e4ceb9f6" alt="Educational Audio Materials" width="800">
+</p>
 
+</details>
