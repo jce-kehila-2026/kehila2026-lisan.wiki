@@ -1,140 +1,168 @@
 # Lisan Project – Wiki Home
 
-Welcome to the official Wiki of the **Lisan Project**.
+Welcome to the official Wiki of the **Lisan Project**, developed in collaboration with the **Lisan organization**.
 
-This Wiki serves as the central documentation hub for our academic project, developed in collaboration with the **Lisan organization**.
+This Wiki contains the technical documentation, installation instructions, user guides, system maintenance information, and final project handover materials.
 
 ---
 
 ## About Lisan
 
-Lisan is a non-profit organization based in Jerusalem that focuses on teaching Hebrew to Arab female students.
+Lisan is a non-profit organization based in Jerusalem that supports Arabic-speaking women in learning and practicing Hebrew.
 
-The organization aims to empower women by improving their language skills, enabling better access to education, employment opportunities, and social integration.
-
----
-
-## Project Overview
-
-This project is part of a software engineering course that simulates a **real-world development process**.
-
-We are building a complete system for the Lisan organization that includes:
-
-- User authentication system (JWT-based)
-- Student learning platform (future phases)
-- Admin management tools
-- AI-based learning support (planned)
+The organization aims to improve access to education, employment opportunities, public services, and social participation through language learning.
 
 ---
 
-## Project Goals
+## Product Overview
 
-The main objectives of the project are:
+The Lisan platform is a web-based Hebrew learning system designed for Arabic-speaking learners.
 
-- Work with a real client and understand real needs
-- Design a system based on actual user requirements
-- Build a secure and scalable backend system
-- Apply full software development lifecycle practices
-- Gain hands-on experience similar to industry-level projects
+The system combines artificial intelligence, language practice, educational content, communication tools, and progress tracking in one platform.
 
 ---
 
-## Backend System (Current Phase)
+## Target Users
 
-The backend system has been implemented with the following features:
+The system supports three main user roles:
 
-### Authentication System
-- Login using email and password
-- Passwords stored securely using bcrypt hashing
-- JWT-based authentication
-- Protected routes using middleware
-
-### Security Features
-- Account lockout after 5 failed login attempts
-- Lock duration: 10 minutes
-- Token expiration (24 hours)
-- Secure Firebase integration
-
-### Technologies Used
-- Node.js
-- Express
-- Firebase Admin SDK
-- Firestore Database
-- JSON Web Tokens (JWT)
-- bcrypt
-- dotenv
+* **Students** – practice Hebrew, use the AI assistant, play vocabulary games, communicate with teachers, and follow their learning progress.
+* **Teachers** – monitor assigned students, review activity and progress, and communicate with students.
+* **Administrators** – manage users, roles, educational content, vocabulary, audio recordings, and system activity.
 
 ---
 
-## Purpose of This Wiki
+## Main Features
 
-This Wiki documents the entire project lifecycle and is used to:
+### AI Hebrew Learning Assistant
 
-- Track project progress and decisions
-- Document architecture and implementation details
-- Share knowledge across the team
-- Maintain transparency and structured communication
+* Interactive Hebrew conversations
+* Responses adapted to the learner’s level
+* Language practice in a safe and accessible environment
+* Support for vocabulary and conversation development
 
----
+### Student Learning Tools
 
-## What You Can Find in This Wiki
+* Vocabulary games and exercises
+* Learning progress tracking
+* Pronunciation and speaking practice
+* Personal profile and learning activity
 
-- Team workflow and collaboration process
-- Backend architecture and design decisions
-- API documentation
-- Project structure and technologies
-- Future development plans
+### Communication
 
----
+* Shared chats between students and teachers
+* Student-to-student communication according to system permissions
+* Notifications for new messages and relevant activity
 
-## Team Collaboration Method
+### Teacher Tools
 
-The team uses GitHub as the main collaboration platform:
+* View assigned students
+* Monitor student progress and activity
+* Review learning results
+* Communicate directly with students
 
-- **Issues** – task definition and tracking  
-- **Project Board** – workflow management  
-- **Branches** – feature isolation  
-- **Pull Requests** – code integration and review  
-- **Code Reviews** – quality control  
+### Administration
 
----
-
-## Development Workflow
-
-1. Tasks are created as Issues  
-2. Each task is developed in a separate branch  
-3. Code is pushed and a Pull Request is opened  
-4. Team members review the code  
-5. After approval, changes are merged into main  
+* Manage students, teachers, and administrators
+* Assign students to teachers
+* Manage roles and permissions
+* Review and approve vocabulary
+* Manage educational and audio content
+* View system statistics and analytics
 
 ---
 
-## Navigation
+## Technologies
 
-- **Team Workflow** – detailed explanation of how the team works  
-- **API Documentation** – backend endpoints and usage  
-- Additional pages will be added as the project evolves  
+### Frontend
+
+* React
+* Vite
+* JavaScript
+* Responsive RTL interface
+* Lucide React
+
+### Backend
+
+* Node.js
+* Express
+* Firebase Admin SDK
+* Firestore
+* JSON Web Tokens
+* bcrypt
+* REST APIs
+
+### Artificial Intelligence and Speech
+
+* Gemini API
+* Azure Speech Services
+* FastAPI AI service
+
+### Development and Deployment
+
+* Git and GitHub
+* Firebase
+* Render
+* Environment-based configuration
 
 ---
 
-## Course Requirement
+## System Architecture
 
-This Wiki fulfills the course requirement of practicing a full GitHub workflow using the web interface.
+The project is divided into three main services:
 
-All team members actively contributed through:
-- Issues
-- Pull Requests
-- Reviews
-- Commits
-- Wiki updates
+1. **Frontend** – the user interface for students, teachers, and administrators.
+2. **Backend** – authentication, authorization, business logic, and Firestore access.
+3. **AI Service** – AI conversation and language-processing functionality.
+
+Sensitive credentials and environment variables are not stored in the Wiki or exposed in the frontend.
 
 ---
 
-## Summary
+## Documentation
 
-This project represents a full software engineering experience, combining:
-- Real client interaction  
-- Backend development  
-- Security implementation  
-- Team collaboration  
-- Documentation practices  
+Use the following pages to navigate through the project documentation:
+
+* [[Customer Handover and Installation]]
+* [[Administrator User Guide]]
+* [[Roles and Permissions]]
+* [[Student and Teacher Guide]]
+* [[Frequently Asked Questions and Troubleshooting]]
+* [[Technical Architecture]]
+* [[API Documentation]]
+* [[Support and Project Links]]
+
+---
+
+## Project Links
+
+* **Source Code:** [[GitHub Repository](https://github.com/jce-kehila-2026/kehila2026-lisan)](https://github.com/jce-kehila-2026/kehila2026-lisan)
+* **Live Website:** To be added
+* **Instructional Video:** To be added
+
+---
+
+## Team Workflow
+
+The team used GitHub throughout the development process:
+
+* Issues for task planning
+* Separate branches for feature development
+* Pull Requests for integration
+* Code reviews for quality control
+* GitHub Wiki for project documentation
+* GitHub Project Board for task tracking
+
+---
+
+## Final Handover
+
+The project documentation is intended to help the Lisan organization:
+
+* Understand the purpose and capabilities of the system
+* Operate the platform after project delivery
+* Manage users, roles, and educational content
+* Install or deploy the system when necessary
+* Identify and resolve common problems
+
+No passwords, private keys, API keys, or other sensitive credentials are included in this Wiki.
