@@ -89,16 +89,9 @@ The student-view preview allows the administrator to inspect how the platform ap
 
 ### Dashboard Screenshot
 
-<details>
-<summary><strong>View Dashboard Screenshot</strong></summary>
-
-<br>
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/b3aeeb6c-1703-47b7-9dfe-6d3bbdb4e155" alt="Administrator Dashboard" width="800">
 </p>
-
-</details>
 
 ---
 
@@ -221,16 +214,9 @@ If the teacher does not see the student, confirm that the assignment was saved s
 
 ### Student Management Screenshot
 
-<details>
-<summary><strong>View Student Management Screenshot</strong></summary>
-
-<br>
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0655e9fc-6f5d-477d-bb8a-854d5bf448db" alt="Student Management" width="800">
 </p>
-
-</details>
 
 ---
 
@@ -346,16 +332,9 @@ Deleting an administrator account should only be done after confirming that anot
 
 ### Teacher and Administrator Management Screenshot
 
-<details>
-<summary><strong>View Teacher and Administrator Management Screenshot</strong></summary>
-
-<br>
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/73b66413-2328-4f6b-a3e1-0b30840c5098" alt="Teacher and Administrator Management" width="800">
 </p>
-
-</details>
 
 ---
 
@@ -434,16 +413,9 @@ Administrators must:
 
 ### AI Conversation Review Screenshot
 
-<details>
-<summary><strong>View AI Conversation Review Screenshot</strong></summary>
-
-<br>
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/4db574a9-1fbb-4d5b-ac4f-0cd3db70a564" alt="AI Conversation Review" width="800">
 </p>
-
-</details>
 
 ---
 
@@ -542,16 +514,9 @@ Administrators should:
 
 ### Vocabulary Review Screenshot
 
-<details>
-<summary><strong>View Vocabulary Review Screenshot</strong></summary>
-
-<br>
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6b189567-a143-4573-adae-b6640b656eaa" alt="Vocabulary Review" width="800">
 </p>
-
-</details>
 
 ---
 
@@ -641,13 +606,205 @@ Use this section to confirm:
 
 ### Educational Audio Materials Screenshot
 
-<details>
-<summary><strong>View Educational Audio Materials Screenshot</strong></summary>
-
-<br>
-
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6494ab76-4334-47ba-a755-48e5e4ceb9f6" alt="Educational Audio Materials" width="800">
 </p>
 
-</details>
+---
+
+## 8. Full Data Analytics
+
+The full analytics screen provides the administrator with a comprehensive overview of activity across the Lisan platform.
+
+All displayed values are calculated from actual system data stored in Firebase and Firestore. The page does not use manually entered or random statistics.
+
+### Opening the Analytics Screen
+
+1. Log in with an administrator account.
+2. Open the main administrator dashboard.
+3. Select **צפייה בניתוח הנתונים המלא**.
+4. The full analytics page is displayed.
+
+The page can also be opened directly at:
+
+**https://lisan-238bb.web.app/admin/analytics**
+
+### Overview Cards
+
+The upper section displays key system indicators, including:
+
+* Total number of students
+* Total number of teachers
+* Total number of users
+* Active users
+* AI conversations
+* AI messages
+* Shared chats
+* Audio recordings
+* Pending vocabulary words
+* Average learning progress
+
+The values may change automatically as users interact with the platform.
+
+### General Search
+
+The general search field can be used to search for relevant students, teachers, or other available records.
+
+Search results are displayed inside the same analytics page.
+
+### Date Filtering
+
+The administrator can select:
+
+* Start date
+* End date
+
+After selecting the dates, select **סינון** to apply the filter.
+
+Only data from the selected period is included in the displayed analytics when date information is available.
+
+Select **רענון** to clear or refresh the current results.
+
+### Analytics Sections
+
+The lower navigation bar contains several analytics sections:
+
+* **סקירה כללית** – general overview
+* **תלמידות** – student analytics
+* **מורות** – teacher analytics
+* **התקדמות** – learning progress
+* **שיחות AI** – AI conversation analytics
+* **צ'אטים משותפים** – shared-chat analytics
+* **אוצר מילים** – vocabulary analytics
+* **הקלטות** – audio and recording analytics
+* **מערכת** – system activity and errors
+
+Selecting a section does not open a separate page. The content changes inside the same analytics screen.
+
+### Student Analytics
+
+The student section may display:
+
+* Student name and email
+* Learning level
+* Assigned teacher
+* Activity status
+* AI conversation count
+* Shared-message activity
+* Audio-recording activity
+* Learning progress
+* Last activity
+
+The administrator can use search and filters to identify active, inactive, high-progress, or low-progress students.
+
+### Teacher Analytics
+
+The teacher section may display:
+
+* Teacher name and email
+* Number of assigned students
+* Student communication activity
+* Reviews or evaluations
+* Average progress of assigned students
+* Last activity
+
+This information helps the organization monitor teacher workload and student assignment distribution.
+
+### Learning Progress Analytics
+
+The progress section may include:
+
+* Average system progress
+* Progress by learning level
+* Highest-progress students
+* Students requiring additional support
+* Detailed student progress records
+
+A value of `0` or **אין נתונים** indicates that no relevant progress data is currently available.
+
+### AI Analytics
+
+The AI section may display:
+
+* Total AI conversations
+* Total AI messages
+* AI activity by student or level
+* Most active users
+* API errors
+* Quota-related errors
+* Response-time information when available
+
+The administrator should use this section to identify unusual failures or interruptions in the AI service.
+
+### Shared-Chat Analytics
+
+The shared-chat section may display:
+
+* Total shared conversations
+* Total messages
+* Student-to-teacher conversations
+* Student-to-student conversations
+* Unread activity
+* Most active participants
+
+### Vocabulary Analytics
+
+The vocabulary section may display:
+
+* Total vocabulary items
+* Pending words
+* Approved words
+* Rejected words
+* Words by learning level
+
+If no pending vocabulary exists, the corresponding value is displayed as `0`.
+
+### Audio Analytics
+
+The recording section may display:
+
+* Total audio recordings
+* Recordings by learning level
+* Recordings by student
+* Pronunciation scores when available
+* Failed speech evaluations when available
+
+### System Analytics
+
+The system section may include available technical information such as:
+
+* API errors
+* Firebase errors
+* AI service errors
+* Failed login attempts
+* Recent system events
+
+Only information recorded by the system can be displayed.
+
+### Interpreting Missing Data
+
+When no data exists for a metric, the system displays:
+
+* `0`
+* An empty table
+* **אין נתונים**
+
+This does not necessarily indicate a technical error. It may simply mean that users have not yet generated the relevant activity.
+
+### Refreshing the Analytics
+
+Use the refresh button after:
+
+* Adding or editing a user
+* Completing a learning activity
+* Sending an AI or shared-chat message
+* Uploading an audio recording
+* Approving or rejecting vocabulary
+
+This reloads the newest available data from the system.
+
+### Analytics Screenshot
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8f0dd2bf-590c-460f-ac2c-0a466430c042" alt="Full Data Analytics" width="800">
+</p>
