@@ -10,7 +10,7 @@ The platform is available at:
 
 # 1. Student Guide
 
-## Student Login
+## 1.1 Student Login
 
 1. Open the Lisan website.
 2. Enter the student email and password.
@@ -21,24 +21,28 @@ Students should keep their login information private and should not share their 
 
 ---
 
-## Student Home Page
+## 1.2 Student Home Page
 
 The student home page provides access to the main learning tools, including:
 
-* AI Hebrew chat
-* Vocabulary games
-* Shared chats
-* Learning progress
-* Audio and pronunciation practice
-* Educational materials
-* Personal profile
-* Notifications
+- AI Hebrew chat
+- Vocabulary games
+- Shared chats
+- Learning progress
+- Audio and pronunciation practice
+- Educational materials
+- Personal profile
+- Notifications
 
 The available content may depend on the student’s learning level.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1a34ede7-63e8-487e-b312-5c7bdcf06806" alt="Student Home Page" width="800">
+</p>
+
 ---
 
-## Using the AI Hebrew Chat
+## 1.3 Using the AI Hebrew Chat
 
 The AI chat allows students to practice Hebrew conversations in an interactive environment.
 
@@ -56,9 +60,13 @@ The AI may adapt its responses according to the student’s learning level.
 
 AI responses may occasionally contain mistakes and should be used as learning support.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8c7973a6-4363-43bc-86b6-04f5efa92408" alt="AI Hebrew Chat" width="800">
+</p>
+
 ---
 
-## Using Speech Features
+## 1.4 Speech-to-Text and Text-to-Speech
 
 The platform includes Speech-to-Text and Text-to-Speech functionality.
 
@@ -83,7 +91,7 @@ For the best result, students should use headphones and a quiet environment.
 
 ---
 
-## Vocabulary Games
+## 1.5 Vocabulary Games
 
 Vocabulary games help students practice Hebrew words according to their learning level.
 
@@ -98,9 +106,21 @@ Vocabulary games help students practice Hebrew words according to their learning
 
 Game activity may be included in the student’s learning progress.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/73dddd88-de94-4064-848e-6df0b938a515" alt="Vocabulary Games" width="800">
+</p>
+
+### Playing a Vocabulary Quiz
+
+During a vocabulary quiz, the student answers questions and receives learning feedback.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/23b3aab4-09c6-4618-a02a-088c38491af2" alt="Vocabulary Quiz" width="800">
+</p>
+
 ---
 
-## Shared Chats
+## 1.6 Shared Chats
 
 Shared chats allow students to communicate with authorized teachers or other permitted users.
 
@@ -114,40 +134,61 @@ Shared chats allow students to communicate with authorized teachers or other per
 
 Students should use shared chats only for appropriate educational communication.
 
----
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/57f68e63-e8dc-4b6d-8bed-d1050ed547dc" alt="Shared Chats" width="800">
+</p>
 
-## Learning Progress
+### Using a Shared Conversation
 
-The progress section may display:
+Inside a shared conversation, the student can read previous messages and send new messages.
 
-* Completed activities
-* AI-chat activity
-* Vocabulary-game results
-* Audio activity
-* Learning level
-* General progress information
-
-If no data is displayed, the student may not have completed enough learning activities yet.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5ea28f78-bcf2-4f01-b9ff-cb6277675c5e" alt="Shared Conversation" width="800">
+</p>
 
 ---
 
-## Student Profile
+## 1.7 Student Learning History
+
+The history screen allows students to view previous activity and learning records.
+
+This may include:
+
+- Previous AI conversations
+- Completed activities
+- Practice history
+- Learning attempts
+- Recent progress information
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6999c28b-48a6-4445-b19d-96216f27058a" alt="Student Learning History" width="800">
+</p>
+
+---
+
+## 1.8 Student Profile and Learning Progress
 
 Students may use the profile screen to view or update supported personal settings.
 
 Depending on the deployed version, the profile may include:
 
-* Name
-* Email
-* Learning level
-* Language preferences
-* Account information
+- Name
+- Email
+- Learning level
+- Language preferences
+- Account information
+- Learning progress
+- Completed activity information
 
 Changes to protected information may require administrator assistance.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/623770b0-f196-4ca5-94e9-54a3fcdccb59" alt="Student Profile and Learning Progress" width="800">
+</p>
+
 ---
 
-## Student Logout
+## 1.9 Student Logout
 
 1. Select the logout icon.
 2. Confirm logout when required.
@@ -159,7 +200,7 @@ Students should always log out when using a shared device.
 
 # 2. Teacher Guide
 
-## Teacher Login
+## 2.1 Teacher Login
 
 1. Open the Lisan website.
 2. Enter the teacher email and password.
@@ -170,43 +211,45 @@ Teacher accounts are created and managed by an administrator.
 
 ---
 
-## Teacher Home Page
+## 2.2 Teacher Home Page
 
-The teacher home page provides access to teaching and monitoring tools, including:
+The teacher interface provides access to teaching and monitoring tools.
 
-* Assigned students
-* Student progress
-* Student activity
-* Shared chats
-* Reviews
-* Educational audio materials
-* Notifications
+Depending on the permissions configured by the administrator, teachers may access:
+
+- Assigned students
+- Student progress
+- Student activity
+- Shared chats
+- Reviews
+- Educational audio materials
+- Notifications
 
 Teachers should only access students assigned to them.
 
 ---
 
-## Viewing Assigned Students
+## 2.3 Viewing Assigned Students
 
 1. Open the student section.
 2. Review the list of assigned students.
 3. Use the search field when available.
 4. Select a student to view additional information.
 
-If a student is missing, contact an administrator to verify the assignment.
+If a student is missing, the teacher should contact an administrator to verify the assignment.
 
 ---
 
-## Monitoring Student Progress
+## 2.4 Monitoring Student Progress
 
 Teachers may review information such as:
 
-* Learning level
-* AI-chat activity
-* Vocabulary activity
-* Audio practice
-* Completed activities
-* General progress
+- Learning level
+- AI-chat activity
+- Vocabulary activity
+- Audio practice
+- Completed activities
+- General progress
 
 ### Steps
 
@@ -218,21 +261,25 @@ Teachers may review information such as:
 
 ---
 
-## Reviewing Student Activity
+## 2.5 Reviewing Student Activity
 
 Depending on the available permissions, teachers may review:
 
-* Learning attempts
-* AI conversations
-* Vocabulary results
-* Audio activity
-* Recent progress
+- Learning attempts
+- AI conversations
+- Vocabulary results
+- Audio activity
+- Recent progress
 
 Teachers should use student information only for educational purposes.
 
 ---
 
-## Communicating with Students
+## 2.6 Communicating with Students
+
+Teachers can communicate with students through shared chats.
+
+### Steps
 
 1. Open the shared-chat section.
 2. Select an assigned student or existing conversation.
@@ -244,9 +291,9 @@ Teachers should avoid sharing private student information in group conversations
 
 ---
 
-## Uploading Educational Audio Materials
+## 2.7 Uploading Educational Audio Materials
 
-Teachers can upload supported audio files for Hebrew practice.
+Teachers can upload supported audio files for Hebrew practice when this permission is enabled.
 
 ### Steps
 
@@ -260,35 +307,35 @@ Teachers can upload supported audio files for Hebrew practice.
 
 Supported formats may include:
 
-* WAV
-* MP3
-* M4A
+- WAV
+- MP3
+- M4A
 
 Before uploading, verify that:
 
-* The audio is clear.
-* The content is educational.
-* The selected level is correct.
-* The file does not contain private information.
-* The organization has permission to use the recording.
+- The audio is clear.
+- The content is educational.
+- The selected level is correct.
+- The file does not contain private information.
+- The organization has permission to use the recording.
 
 ---
 
-## Teacher Reviews
+## 2.8 Teacher Reviews
 
 Where available, teachers may review student learning activity or provide feedback.
 
 Teachers should:
 
-* Review the correct student.
-* Use clear and respectful language.
-* Base feedback on actual student activity.
-* Avoid including sensitive information.
-* Save the review after checking it.
+- Review the correct student.
+- Use clear and respectful language.
+- Base feedback on actual student activity.
+- Avoid including sensitive information.
+- Save the review after checking it.
 
 ---
 
-## Teacher Logout
+## 2.9 Teacher Logout
 
 1. Select the logout icon.
 2. Confirm logout when required.
@@ -302,12 +349,12 @@ Teachers should log out after using a shared or public device.
 
 Students and teachers must:
 
-* Keep passwords private.
-* Avoid sharing accounts.
-* Log out from shared devices.
-* Avoid publishing private conversations.
-* Report suspicious account activity.
-* Contact an administrator when access is incorrect.
+- Keep passwords private.
+- Avoid sharing accounts.
+- Log out from shared devices.
+- Avoid publishing private conversations.
+- Report suspicious account activity.
+- Contact an administrator when access is incorrect.
 
 Teachers must not access or share information about students who are not assigned to them.
 
@@ -317,48 +364,84 @@ Teachers must not access or share information about students who are not assigne
 
 ## The student cannot log in
 
-* Check the email and password.
-* Confirm that the account is active.
-* Wait if the account was temporarily locked.
-* Contact an administrator.
+Possible solutions:
 
-## The teacher cannot see a student
-
-* Confirm that the student was assigned to the teacher.
-* Refresh the page.
-* Log out and log in again.
-* Contact an administrator.
-
-## The microphone does not work
-
-* Allow microphone access in the browser.
-* Check the selected microphone.
-* Close other applications using the microphone.
-* Refresh the page.
-* Try Google Chrome.
-
-## The AI chat does not respond
-
-* Check the internet connection.
-* Try again later.
-* Contact an administrator if the problem continues.
-
-## No progress data is displayed
-
-The user may not have completed enough activities yet, or the latest data may require refreshing.
+- Check the email and password.
+- Confirm that the account is active.
+- Wait if the account was temporarily locked.
+- Contact an administrator.
 
 ---
 
-# 5. Screenshots
+## The teacher cannot see a student
 
-Add screenshots for the following screens:
+Possible solutions:
 
-* Student home page
-* AI chat
-* Vocabulary game
-* Shared chat
-* Student progress
-* Teacher home page
-* Assigned students
-* Teacher progress view
-* Educational materials upload
+- Confirm that the student was assigned to the teacher.
+- Refresh the page.
+- Log out and log in again.
+- Contact an administrator.
+
+---
+
+## The microphone does not work
+
+Possible solutions:
+
+- Allow microphone access in the browser.
+- Check the selected microphone.
+- Close other applications using the microphone.
+- Refresh the page.
+- Try Google Chrome.
+
+---
+
+## The AI chat does not respond
+
+Possible solutions:
+
+- Check the internet connection.
+- Refresh the page.
+- Try again later.
+- Contact an administrator if the problem continues.
+
+---
+
+## No progress data is displayed
+
+Possible reasons:
+
+- The user has not completed enough activities yet.
+- The page needs refreshing.
+- The latest data has not been saved yet.
+- The user does not have permission to view the data.
+
+Possible solutions:
+
+- Complete more learning activities.
+- Refresh the page.
+- Log out and log in again.
+- Contact an administrator if the problem continues.
+
+---
+
+# 5. Notes for Teachers
+
+Teachers should:
+
+- Use the platform only for educational purposes.
+- Respect student privacy.
+- Review only assigned students.
+- Avoid sharing student information outside the platform.
+- Report technical issues to the administrator.
+- Provide feedback in a clear, respectful, and supportive way.
+
+---
+
+# 6. Final Notes
+
+This guide is intended to help students and teachers use the Lisan Learning Platform correctly after project delivery.
+
+The platform should be used as an educational support tool for Hebrew learning, communication, and progress tracking.
+
+No passwords, private keys, API keys, or other sensitive credentials are included in this guide.
