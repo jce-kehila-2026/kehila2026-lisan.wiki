@@ -551,11 +551,3 @@ Do not include:
 
 For code-related problems, the organization may use the GitHub repository issue tracker if this support process remains active.
 
----
-
-# Related Documentation
-
-* [[Customer Handover and Installation]]
-* [[Administrator User Guide]]
-* [[Student and Teacher Guide]]
-* [[Roles and Permissions]]
