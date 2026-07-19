@@ -683,8 +683,8 @@ When reporting a problem, include:
 - Approximate time of the problem
 - Screenshot
 - Error message
-- Steps that caused the problem
 - Browser and device type
+- Steps that caused the problem
 
 Never include:
 
