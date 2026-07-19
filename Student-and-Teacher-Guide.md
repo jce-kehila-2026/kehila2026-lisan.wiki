@@ -425,75 +425,16 @@ Possible solutions:
 
 ---
 
-# 5. Screenshots
+# 5. Notes for Teachers
 
-This section includes screenshots of the main student screens in the Lisan Learning Platform.
+Teachers should:
 
-## Student Home Page
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/1a34ede7-63e8-487e-b312-5c7bdcf06806" alt="Student Home Page" width="800">
-</p>
-
----
-
-## AI Hebrew Chat
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/8c7973a6-4363-43bc-86b6-04f5efa92408" alt="AI Hebrew Chat" width="800">
-</p>
-
----
-
-## Vocabulary Games
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/73dddd88-de94-4064-848e-6df0b938a515" alt="Vocabulary Games" width="800">
-</p>
-
----
-
-## Vocabulary Quiz
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/23b3aab4-09c6-4618-a02a-088c38491af2" alt="Vocabulary Quiz" width="800">
-</p>
-
----
-
-## Shared Chats
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/57f68e63-e8dc-4b6d-8bed-d1050ed547dc" alt="Shared Chats" width="800">
-</p>
-
----
-
-## Shared Conversation
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/5ea28f78-bcf2-4f01-b9ff-cb6277675c5e" alt="Shared Conversation" width="800">
-</p>
-
----
-
-## Student Learning History
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/6999c28b-48a6-4445-b19d-96216f27058a" alt="Student Learning History" width="800">
-</p>
-
----
-
-## Student Profile and Learning Progress
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/623770b0-f196-4ca5-94e9-54a3fcdccb59" alt="Student Profile and Learning Progress" width="800">
-</p>
-
----
-
-Teacher screenshots are documented in the Administrator User Guide because the teacher interface uses the same management-style interface with permissions limited according to the teacher role.
+- Use the platform only for educational purposes.
+- Respect student privacy.
+- Review only assigned students.
+- Avoid sharing student information outside the platform.
+- Report technical issues to the administrator.
+- Provide feedback in a clear, respectful, and supportive way.
 
 ---
 
