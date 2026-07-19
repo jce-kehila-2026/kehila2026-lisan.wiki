@@ -28,7 +28,7 @@ The system supports three main user roles:
 
 * **Students** – practice Hebrew, use the AI assistant, play vocabulary games, communicate with teachers, and follow their learning progress.
 * **Teachers** – monitor assigned students, review activity and progress, and communicate with students.
-* **Administrators** – manage users, roles, educational content, vocabulary, audio recordings, and system activity.
+* **Administrators** – manage users, roles, educational content, vocabulary, audio recordings, analytics, and system activity.
 
 ---
 
@@ -119,26 +119,42 @@ Sensitive credentials and environment variables are not stored in the Wiki or ex
 
 ---
 
-## Documentation
+## Project Team
 
-Use the following pages to navigate through the project documentation:
+The project was developed by a team of five students:
 
-* [[Customer Handover and Installation]]
-* [[Administrator User Guide]]
-* [[Roles and Permissions]]
-* [[Student and Teacher Guide]]
-* [[Frequently Asked Questions and Troubleshooting]]
-* [[Technical Architecture]]
-* [[API Documentation]]
-* [[Support and Project Links]]
+* **Mohammad Salameh** – Backend development, REST APIs, authentication, Firebase integration, and server-side logic.
+* **Anas** – Artificial intelligence integration and AI-based learning functionality.
+* **Abdullah** – Speech-to-Text and Text-to-Speech functionality.
+* **Layan** – Frontend development and user interface implementation.
+* **Tala** – Frontend development and user interface implementation.
+
+---
+
+## Documentation Pages
+
+The Wiki includes the following main documentation pages:
+
+* Customer Handover and Installation
+* Administrator User Guide
+* Roles and Permissions
+* Student and Teacher Guide
+* Frequently Asked Questions and Troubleshooting
+
+These pages explain how to install, operate, maintain, and troubleshoot the platform after delivery.
 
 ---
 
 ## Project Links
 
-* **Source Code:** [[GitHub Repository](https://github.com/jce-kehila-2026/kehila2026-lisan)](https://github.com/jce-kehila-2026/kehila2026-lisan)
-* **Live Website:** To be added
-* **Instructional Video:** To be added
+* **Live Website:**
+  https://lisan-238bb.web.app/
+
+* **Source Code:**
+  https://github.com/jce-kehila-2026/kehila2026-lisan
+
+* **GitHub Wiki:**
+  https://github.com/jce-kehila-2026/kehila2026-lisan/wiki
 
 ---
 
